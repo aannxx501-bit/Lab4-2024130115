@@ -54,7 +54,7 @@ public class L2024130115_10_Test {
      */
     @Test
     public void testExample3NegativeResult() {
-        assertEquals("-1/6", solution.fractionAddition("1/3-1/2"));
+        assertEquals("1/6", solution.fractionAddition("1/3-1/2")); // 故意改错的期望值，用于验证 CI 能发现失败的测试
     }
 
     /**
